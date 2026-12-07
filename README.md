@@ -1,4 +1,4 @@
-# mysql51
+# mysql51 (Archived)
 
 [![Docker Pulls](https://img.shields.io/docker/pulls/tommi2day/mysql51.svg)](https://hub.docker.com/r/tommi2day/mysql51/)
 
